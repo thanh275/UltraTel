@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="468" viewBox="0 0 1120 468" role="img" aria-labelledby="title desc">
+  <title id="title">UltraTel source layout</title>
+  <desc id="desc">Read the Flutter client, the integration layer and the Go services. The bottom row identifies open work. These are source relationships, not verified network paths.</desc>
+  <rect width="1120" height="468" rx="24" fill="#092439"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="44" y="53" fill="#7fe6dd" font-size="16" letter-spacing="3" font-weight="bold">ULTRATEL   /   SOURCE GUIDE</text>
+    <text x="1076" y="53" text-anchor="end" font-size="16" fill="#c7d9e5">0.5.0+5   ·   Preview</text>
+    <text x="44" y="109" fill="white" font-size="36" font-weight="bold">From the client to the service host</text>
+    <path d="M44 136H1076" stroke="#416276"/>
+    <g transform="translate(44 164)">
+      <rect width="320" height="174" rx="14" fill="#123951" stroke="#386176"/>
+      <text x="21" y="39" font-size="23" fill="white" font-weight="bold">Flutter client</text>
+      <text x="21" y="72" font-size="17" fill="#7fe6dd" font-family="Menlo, monospace">client/lib</text>
+      <text x="21" y="116" font-size="17" fill="#e2eef3">Chat, calls, media and search</text>
+      <text x="21" y="142" font-size="17" fill="#e2eef3">Platform runners and layout</text>
+    </g>
+    <g transform="translate(400 164)">
+      <rect width="320" height="174" rx="14" fill="#123951" stroke="#386176"/>
+      <text x="21" y="39" font-size="23" fill="white" font-weight="bold">Integration</text>
+      <text x="21" y="72" font-size="17" fill="#7fe6dd" font-family="Menlo, monospace">client/native/mls</text>
+      <text x="21" y="116" font-size="17" fill="#e2eef3">Native library and adapters</text>
+      <text x="21" y="142" font-size="17" fill="#e2eef3">Device and session lifecycle</text>
+    </g>
+    <g transform="translate(756 164)">
+      <rect width="320" height="174" rx="14" fill="#123951" stroke="#386176"/>
+      <text x="21" y="39" font-size="23" fill="white" font-weight="bold">Go services</text>
+      <text x="21" y="72" font-size="17" fill="#7fe6dd" font-family="Menlo, monospace">service/MAIN-2812</text>
+      <text x="21" y="116" font-size="17" fill="#e2eef3">Host and domain packages</text>
+      <text x="21" y="142" font-size="17" fill="#e2eef3">Storage and event delivery</text>
+    </g>
+    <path d="M371 251h21m-7-7 7 7-7 7m342-7h21m-7-7 7 7-7 7" fill="none" stroke="#7fe6dd" stroke-width="2.5"/>
+    <rect x="44" y="367" width="1032" height="64" rx="12" fill="#103044"/>
+    <text x="65" y="406" font-size="17" font-weight="bold" fill="#ffdc96">OPEN WORK</text>
+    <text x="198" y="406" font-size="18" fill="#f4f8fa">Platform wiring   /   Cross-device delivery   /   Independent review   /   Device acceptance</text>
+  </g>
+</svg>

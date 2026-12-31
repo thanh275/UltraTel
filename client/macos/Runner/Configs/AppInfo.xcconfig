@@ -1,0 +1,3 @@
+PRODUCT_NAME = UltraTel
+PRODUCT_BUNDLE_IDENTIFIER = app.ultratel.client
+PRODUCT_COPYRIGHT = © 2026 UltraTel

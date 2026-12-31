@@ -1,0 +1,52 @@
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pfx
+*.key
+*.pem
+*.jks
+*.keystore
+key.properties
+google-services.json
+GoogleService-Info.plist
+*.mobileprovision
+# Developer tools
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.log
+__pycache__/
+*.py[cod]
+# Generated application outputs
+.dart_tool/
+.flutter-plugins*
+.pub-cache/
+.android/
+.gradle/
+build/
+local.properties
+Pods/
+DerivedData/
+**/xcuserdata/
+**/Flutter/ephemeral/
+**/Flutter/Generated.xcconfig
+**/flutter_export_environment.sh
+target/
+*.apk
+*.aab
+*.ipa
+*.dSYM/
+*.xcarchive/
+*.db
+*.sqlite*
+*.zip
+# Local coordination and working data
+.codex/
+.claude/
+OPS_AI/
+Backups/
+M5-WORK/

@@ -1,0 +1,14 @@
+UltraTel
+Copyright 2026 Nguyen Phuoc Thanh
+
+Original project contributions are distributed under the Apache License, Version 2.0.
+Existing copyright and attribution notices remain with their respective owners.
+
+The Android Gradle Wrapper scripts and JAR are Gradle components distributed
+under the Apache License, Version 2.0. The wrapper JAR was supplied through
+the Flutter SDK. See https://gradle.org/ and https://github.com/gradle/gradle.
+
+Flutter-generated platform scaffolding originates from the Flutter project.
+See the accompanying Flutter copyright notice in THIRD_PARTY_NOTICES.md.
+Dependencies obtained separately retain their own licenses. The package
+manifests and lock files identify those dependencies.

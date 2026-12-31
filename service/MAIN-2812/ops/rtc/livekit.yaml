@@ -1,0 +1,39 @@
+# CHỈ LÀ MẪU RÀ SOÁT NGOẠI TUYẾN. Không chạy hoặc kích hoạt mẫu này.
+# Trước khi sử dụng, trình giám sát tin cậy phải thay thế mẫu bằng cấu hình
+# riêng có ACL hạn chế và cấp thông tin xác thực mới ngoài tệp mẫu.
+# Kiểm tra các giới hạn theo phiên bản đã cài đặt và chứng chỉ khớp tên máy chủ.
+# Tạo phòng tường minh tại dịch vụ khác. Không ghi âm, ghi hình hoặc lưu dữ liệu media.
+# Cô lập cổng 7880 và đầu cuối TLS trong không gian tên mạng riêng biệt.
+# Chỉ dùng 7880 cho WS/API qua reverse proxy riêng kết thúc TLS bên ngoài trên 443.
+# Chỉ cho phép use_external_ip sau khi có phê duyệt mạng.
+# Không dùng proxy HTTP cho các cổng media. Khả năng dùng UDP và chi phí chưa rõ.
+# TURN cần đầu cuối riêng chuyển tiếp TLS nguyên bản ở lớp 4 từ 443 tới đầu cuối
+# TURN/TLS đã công bố, hoặc công bố rõ cổng 5349. Cấu hình bộ cân bằng tải
+# và cấu hình triển khai thực tế phải khớp với phương án đã chọn.
+# Xác minh dải cổng relay hẹp trước khi áp dụng ACL. Mẫu này không mở cổng nào.
+port: 7880
+bind_addresses: ["127.0.0.1"]
+
+rtc:
+  tcp_port: 7881
+  udp_port: 7882 # UDP mux
+  use_external_ip: true
+
+turn:
+  enabled: true
+  tls_port: 5349
+  udp_port: 0
+  external_tls: false
+  domain: "turn.invalid"
+  cert_file: "/run/ultratel/turn/fullchain.pem"
+  key_file: "/run/ultratel/turn/key.pem"
+  relay_range_start: 41000
+  relay_range_end: 41031
+
+room:
+  auto_create: false
+
+logging:
+  level: warn
+
+development: false

@@ -1,0 +1,11 @@
+# Preserve the release snapshot across platforms
+/client/** -text
+/service/** -text
+*.png binary
+*.jar binary
+*.ico binary
+*.md text eol=lf
+*.sha256 text eol=lf
+*.yml text eol=lf
+/tools/*.py text eol=lf
+/client/android/gradlew.bat -text whitespace=cr-at-eol
